@@ -1,0 +1,30 @@
+[14-Jul-2025 18:35:06 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/doctor/pendingDoctors.php:50
+Stack trace:
+#0 /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/doctor/pendingDoctors.php(50): mysqli_fetch_assoc(false)
+#1 {main}
+  thrown in /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/doctor/pendingDoctors.php on line 50
+[14-Jul-2025 18:35:17 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/doctor/pendingDoctors.php:50
+Stack trace:
+#0 /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/doctor/pendingDoctors.php(50): mysqli_fetch_assoc(false)
+#1 {main}
+  thrown in /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/doctor/pendingDoctors.php on line 50
+[14-Jul-2025 19:11:27 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/doctor/pendingDoctors.php:50
+Stack trace:
+#0 /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/doctor/pendingDoctors.php(50): mysqli_fetch_assoc(false)
+#1 {main}
+  thrown in /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/doctor/pendingDoctors.php on line 50
+[14-Jul-2025 19:11:48 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/doctor/pendingDoctors.php:50
+Stack trace:
+#0 /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/doctor/pendingDoctors.php(50): mysqli_fetch_assoc(false)
+#1 {main}
+  thrown in /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/doctor/pendingDoctors.php on line 50
+[14-Jul-2025 19:12:55 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/doctor/pendingDoctors.php:52
+Stack trace:
+#0 /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/doctor/pendingDoctors.php(52): mysqli_fetch_assoc(false)
+#1 {main}
+  thrown in /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/doctor/pendingDoctors.php on line 52
+[14-Jul-2025 19:13:21 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/doctor/pendingDoctors.php:52
+Stack trace:
+#0 /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/doctor/pendingDoctors.php(52): mysqli_fetch_assoc(false)
+#1 {main}
+  thrown in /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/doctor/pendingDoctors.php on line 52

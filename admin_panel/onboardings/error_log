@@ -1,0 +1,15 @@
+[14-Jul-2025 18:35:26 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/onboardings/viewProfiles.php:37
+Stack trace:
+#0 /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/onboardings/viewProfiles.php(37): mysqli_fetch_assoc(false)
+#1 {main}
+  thrown in /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/onboardings/viewProfiles.php on line 37
+[14-Jul-2025 18:35:54 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/onboardings/viewProfiles.php:37
+Stack trace:
+#0 /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/onboardings/viewProfiles.php(37): mysqli_fetch_assoc(false)
+#1 {main}
+  thrown in /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/onboardings/viewProfiles.php on line 37
+[14-Jul-2025 18:36:00 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_assoc(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/onboardings/viewProfiles.php:37
+Stack trace:
+#0 /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/onboardings/viewProfiles.php(37): mysqli_fetch_assoc(false)
+#1 {main}
+  thrown in /home/sftsln/public_html/clinomart.sftslnspanel.com/updated/clinomart/onboardings/viewProfiles.php on line 37

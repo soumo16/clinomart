@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "service_name": "Tooth Cleaning",
+        "service_desc": "Basic dental cleaning service",
+        "service_count": 20
+    },
+    {
+        "id": 2,
+        "service_name": "Root Canal",
+        "service_desc": "Advanced treatment for tooth decay",
+        "service_count": 15
+    },
+    {
+        "id": 3,
+        "service_name": "Dental Implants",
+        "service_desc": "Replacing missing teeth with implants",
+        "service_count": 10
+    },
+    {
+        "id": 4,
+        "service_name": "Teeth Whitening",
+        "service_desc": "Cosmetic dental service for brighter teeth",
+        "service_count": 5
+    }
+]
